@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Action Product API](#action-product-api) | `/v2/action/product` | 2 | Action Product API |
-| [Action Search API](#action-search-api) | `/v2/action/search` | 2 | Action Search API |
+| [Action Product API](#action-product-api) | `/v2/action/product` | 200 | Action Product API |
+| [Action Search API](#action-search-api) | `/v2/action/search` | 200 | Action Search API |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Action Product API: fetch full product page data from a product ID or URL on Action.com. Returns pricing, specs, images, breadcrumbs and availability via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/action/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/action/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -189,7 +189,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Action Search API: search product listings by keyword or URL on Action.com across European locales. Returns prices, images, locale, currency and pagination via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/action/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/action/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -366,7 +366,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/action/product` **2**, `/v2/action/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/action/product` **200**, `/v2/action/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Action API return?
 
