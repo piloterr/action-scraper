@@ -8,15 +8,15 @@
 
 The **Piloterr Action Scraper API** lets you extract public data from Action as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Action Product API** — Action Product API: fetch full product page data from a product ID or URL on Action.com.
-- **Action Search API** — Action Search API: search product listings by keyword or URL on Action.com across European locales.
+- **Action Product API** — Action product API: get a full Action.com product page from a product ID or URL, with price, specs, images, breadcrumbs and availability.
+- **Action Search API** — Action search API: search product listings on Action.com by keyword or URL across European locales, with prices, images, currency and pagination.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Action Product API](#action-product-api) | `/v2/action/product` | 200 | Action Product API |
-| [Action Search API](#action-search-api) | `/v2/action/search` | 200 | Action Search API |
+| [Action Product API](#action-product-api) | `/v2/action/product` | 200 | Action product API |
+| [Action Search API](#action-search-api) | `/v2/action/search` | 200 | Action search API |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Action Product API
 
-Action Product API: fetch full product page data from a product ID or URL on Action.com. Returns pricing, specs, images, breadcrumbs and availability via browser rendering.
+Action product API: get a full Action.com product page from a product ID or URL, with price, specs, images, breadcrumbs and availability.
 
 `GET | POST https://api.piloterr.com/v2/action/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -187,7 +187,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Action Search API
 
-Action Search API: search product listings by keyword or URL on Action.com across European locales. Returns prices, images, locale, currency and pagination via browser rendering.
+Action search API: search product listings on Action.com by keyword or URL across European locales, with prices, images, currency and pagination.
 
 `GET | POST https://api.piloterr.com/v2/action/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
